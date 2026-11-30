@@ -31,11 +31,18 @@ python3.11 -m venv .venv
 .venv/bin/python -m pip install ipykernel numpy pandas matplotlib scipy plotly catboost
 ```
 
+## Данные
+
+- [Уровень воды The Battery](data/raw/noaa_8518750_hourly_height.csv)
+- [Расчётный прилив The Battery](data/raw/noaa_8518750_predictions.csv)
+- [Давление The Battery](data/processed/noaa_8518750_air_pressure_filled.csv)
+- [Ветер Robbins Reef](data/processed/noaa_8530973_wind_filled.csv)
+- [Все исходные данные](data/raw) · [Все подготовленные данные](data/processed)
+
 ## Где смотреть детали
 
 | Материал | Что внутри |
 | --- | --- |
-| [Данные](DATASETS.md) | Источники, станции, единицы измерения и флаги качества |
 | [EDA](nyc_storm_surge_eda.ipynb) и [пропуски](nyc_missing_data_inspection.ipynb) | Распределения, экстремумы и восстановление рядов |
 | [Признаки](nyc_feature_engineering.ipynb) | Список признаков и проверка их доступности на момент выпуска |
 | [Регрессия CatBoost](nyc_catboost.ipynb) | Прогноз дельты на +6 часов и разбор ошибки на пике |
